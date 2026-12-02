@@ -24,3 +24,5 @@ Get a free key at https://console.groq.com/keys (or paste it into the app sideba
 ## Limitations / future work
 - TF-IDF matches keywords, not meaning. Next step: embeddings + a vector store (e.g., FAISS).
 - Scanned PDFs need OCR.
+
+- ![Demo] (demo.png)
