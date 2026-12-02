@@ -25,4 +25,4 @@ Get a free key at https://console.groq.com/keys (or paste it into the app sideba
 - TF-IDF matches keywords, not meaning. Next step: embeddings + a vector store (e.g., FAISS).
 - Scanned PDFs need OCR.
 
-- ! [Demo] (demo.png)
+- ![pdf-QA-chatbot Demo](demo.png)
